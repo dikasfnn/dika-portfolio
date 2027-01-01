@@ -1,0 +1,14 @@
+{
+  "name": "dika-portfolio",
+  "version": "1.0.0",
+  "description": "Website portofolio Muhammad Zakaria Andika Sofyan",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["portfolio", "architecture"],
+  "author": "Muhammad Zakaria Andika Sofyan",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
