@@ -27,6 +27,10 @@ button:active{transform:scale(.93);transition-duration:.08s}
 @keyframes rip{to{transform:scale(26);opacity:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<script type="module">
+import { injectSpeedInsights } from './node_modules/@vercel/speed-insights/dist/index.mjs';
+injectSpeedInsights();
+</script>
 </head>
 <body data-view="home">
 
